@@ -1,0 +1,15 @@
+{
+  "name": "desksandloops-script-fact-checker",
+  "description": "Free Claude skill from Desks & Loops.",
+  "owner": {
+    "name": "Desks & Loops",
+    "email": "desksandloops-support@agentmail.to"
+  },
+  "plugins": [
+    {
+      "name": "desksandloops-fact-checker",
+      "source": "./",
+      "description": "Finds every factual claim in a script or article, checks each against sources when web search is on, and lists what to correct, source or cut."
+    }
+  ]
+}

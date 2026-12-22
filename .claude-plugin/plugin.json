@@ -1,0 +1,21 @@
+{
+  "name": "desksandloops-fact-checker",
+  "displayName": "Script Fact Checker by Desks & Loops",
+  "version": "1.0.0",
+  "description": "Finds every factual claim in a script or article, checks each against sources when web search is on, and lists what to correct, source or cut.",
+  "author": {
+    "name": "Desks & Loops",
+    "email": "desksandloops-support@agentmail.to"
+  },
+  "homepage": "https://github.com/desksandloops-dev/script-fact-checker",
+  "repository": "https://github.com/desksandloops-dev/script-fact-checker",
+  "license": "MIT",
+  "keywords": [
+    "fact-checking",
+    "script",
+    "sources",
+    "writing",
+    "video",
+    "newsletter"
+  ]
+}
